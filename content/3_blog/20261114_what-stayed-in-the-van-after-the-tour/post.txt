@@ -1,0 +1,17 @@
+Title: What stayed in the van after the tour
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A box of adapters, a pencil stub and a folded set list make up the final unofficial inventory."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-11-14
+
+----
+
+Uuid: e873251e9728e274

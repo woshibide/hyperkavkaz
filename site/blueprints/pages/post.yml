@@ -19,12 +19,18 @@ columns:
       meta:
         type: fields
         fields:
+          citedWork:
+            label: Work title to italicize
+            type: text
+            help: Copy the album or other standalone work title exactly as it appears in the post title.
           category:
             type: select
             required: true
             options:
               media: Media
               events: Events
+              releases: Releases
+              news: News
             help: Media covers interviews and features.
           date:
             type: date

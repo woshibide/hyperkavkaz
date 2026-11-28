@@ -1,0 +1,17 @@
+Title: Notes from the packing bench
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Folded corners and a loose insert survive a test mailing better than the first sleeve mock-up."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-07-29
+
+----
+
+Uuid: 07e15cb48f6e2d15

@@ -27,6 +27,25 @@ tabs:
         label: YouTube
         type: url
         width: 1/3
+      soundcloud:
+        label: SoundCloud
+        type: url
+        width: 1/3
+      telegram:
+        label: Telegram
+        type: url
+        width: 1/3
+      listeninglinks:
+        label: Listening links in the footer
+        type: structure
+        fields:
+          label:
+            type: text
+            required: true
+          link:
+            label: URL
+            type: url
+            required: true
       loop:
         label: Feedback tool (Loop)
         type: toggle

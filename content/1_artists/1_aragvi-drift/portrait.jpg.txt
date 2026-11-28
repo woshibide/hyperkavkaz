@@ -1,0 +1,9 @@
+Alt: Person facing away in a black T-shirt with Cyrillic lettering.
+
+----
+
+Uuid: nhxyko2qhpfwej9c
+
+----
+
+Template: image

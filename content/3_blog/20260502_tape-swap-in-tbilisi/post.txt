@@ -1,0 +1,17 @@
+Title: Tape swap in Tbilisi
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Bring a cassette and a handwritten note about side B. Each swap ends with one track played for the room."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-05-02
+
+----
+
+Uuid: 486106d18e3ff8a7

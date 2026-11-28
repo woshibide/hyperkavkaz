@@ -1,0 +1,25 @@
+Title: Salem hoodie
+
+----
+
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse vitae arcu at justo volutpat interdum. Donec euismod, sem quis cursus faucibus, nibh lorem tincidunt nunc, vitae placerat libero justo eu risus.
+
+----
+
+Price: 55
+
+----
+
+Availability: preorder
+
+----
+
+Format: Pullover hoodie
+
+----
+
+Cover: - file://2df90ab139df397c
+
+----
+
+Uuid: ca713c51b028477c

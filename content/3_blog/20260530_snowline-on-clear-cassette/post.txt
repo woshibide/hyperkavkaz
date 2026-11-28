@@ -1,0 +1,17 @@
+Title: Snowline on clear cassette
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A clear shell leaves the tape visible as the choir moves from a single voice to a full chord."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: releases
+
+----
+
+Date: 2026-05-30
+
+----
+
+Uuid: 754235c8b7145945

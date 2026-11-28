@@ -1,4 +1,4 @@
-title: Press
+title: Contact
 icon: megaphone
 
 columns:
@@ -8,37 +8,22 @@ columns:
       fields:
         type: fields
         fields:
+          email:
+            label: Contact email
+            type: email
           text:
             label: Introduction
-            type: tiptap
-            uploads: image
+            type: textarea
             size: small
-          coverage:
+            buttons: false
+            help: Write one paragraph in Markdown.
+          coverageInfo:
             label: Coverage
-            type: structure
-            sortBy: date desc
-            fields:
-              outlet:
-                type: text
-                required: true
-              headline:
-                type: text
-                required: true
-              link:
-                type: url
-              date:
-                type: date
-                required: true
-                default: today
+            type: info
+            text: Listed blog posts in the Media category appear here automatically, newest first.
   sidebar:
     width: 1/3
     sections:
-      contact:
-        type: fields
-        fields:
-          email:
-            label: Press contact
-            type: email
       downloads:
         type: files
         label: Press kit

@@ -6,4 +6,8 @@ Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","te
 
 ----
 
+Signupcopy: Sign up for the HYPERKAVKAZ newsletter for new releases and events. Unsubscribe at any time using the link in each email.
+
+----
+
 Uuid: zjeudykodwlvmzxu

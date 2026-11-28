@@ -1,0 +1,17 @@
+Title: A pocket edition of the sampler
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A folded insert puts the full running order and recording credits on a sheet small enough for a cassette case."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: releases
+
+----
+
+Date: 2026-10-05
+
+----
+
+Uuid: 455777b1ee4296dc

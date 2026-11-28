@@ -1,0 +1,17 @@
+Title: Two projectors and a drum machine
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Short film loops run at different speeds while a live drum pattern holds the room together."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-08-06
+
+----
+
+Uuid: 876076260f3ab1c5

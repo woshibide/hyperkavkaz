@@ -10,8 +10,9 @@ columns:
         fields:
           text:
             label: Description
-            type: tiptap
-            uploads: image
+            type: textarea
+            buttons: false
+            help: Write the product description in Markdown.
             size: large
           tracklist:
             type: structure
@@ -31,6 +32,9 @@ columns:
       meta:
         type: fields
         fields:
+          isAlbum:
+            label: Title names an album, EP or compilation
+            type: toggle
           price:
             type: number
             min: 0

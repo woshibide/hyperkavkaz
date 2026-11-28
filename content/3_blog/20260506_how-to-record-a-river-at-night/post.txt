@@ -1,0 +1,17 @@
+Title: How to record a river at night
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Aragvi Drift describes keeping a microphone out of the wind and the recorder close enough to hear the stones move."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: media
+
+----
+
+Date: 2026-05-06
+
+----
+
+Uuid: 0ed9695899ce3195

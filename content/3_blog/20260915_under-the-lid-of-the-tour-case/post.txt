@@ -1,0 +1,17 @@
+Title: Under the lid of the tour case
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A packing diagram leaves space for spare fuses, adapters and the notebook everyone forgets."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-09-15
+
+----
+
+Uuid: 0c74d612d1060162

@@ -12,7 +12,7 @@ return function ($page) {
       throw new NotFoundException('Unknown blog filter or page');
     }
 
-    $query = array_filter(['category' => $category, 'page' => $number]);
+    $query = array_filter(['category' => $category]);
     go($page->url(['query' => $query]), 301);
   }
 

@@ -1,0 +1,17 @@
+Title: One record played twice
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"The room hears the same side once in silence and again after a conversation with the person who chose it."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-10-25
+
+----
+
+Uuid: abfee519347948f6

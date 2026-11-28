@@ -6,4 +6,3 @@ sections:
     type: pages
     label: Artists
     template: artist
-    sortBy: title asc

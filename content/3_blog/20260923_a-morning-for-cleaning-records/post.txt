@@ -1,0 +1,17 @@
+Title: A morning for cleaning records
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A workshop starts with discarded singles and ends with a comparison of the lead-in grooves."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-09-23
+
+----
+
+Uuid: c3f10fd5eb26e8f8

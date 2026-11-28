@@ -1,0 +1,17 @@
+Title: Listening diary from a night train
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A writer follows a sequence of tracks through tunnel noise, station bells and the silence between stops."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: media
+
+----
+
+Date: 2026-06-23
+
+----
+
+Uuid: b2f4fb2150a5418c

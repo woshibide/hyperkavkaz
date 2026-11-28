@@ -75,3 +75,8 @@ Icon
 # Generated GitHub Pages preview
 /_preview/
 /.preview-*/
+
+# Locally supplied ABC Areal webfonts
+/assets/fonts/ABCAreal-Regular.woff2
+/assets/fonts/ABCAreal-RegularItalic.woff2
+/assets/fonts/ABCArealMono-Regular.woff2

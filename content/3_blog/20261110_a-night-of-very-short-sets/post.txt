@@ -1,0 +1,17 @@
+Title: A night of very short sets
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Each performer has ten minutes and one instrument, with a shared tape loop bridging the changeovers."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-11-10
+
+----
+
+Uuid: 38128f0a7ded8f11

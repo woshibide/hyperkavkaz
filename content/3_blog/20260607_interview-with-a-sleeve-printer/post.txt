@@ -1,0 +1,17 @@
+Title: Interview with a sleeve printer
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A printer opens a drawer of test pulls and shows how the rough edge of a letter survives the press."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: media
+
+----
+
+Date: 2026-06-07
+
+----
+
+Uuid: 6e71d166e07fbf41

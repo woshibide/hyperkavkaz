@@ -1,0 +1,17 @@
+Title: An open deck in Osaka
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"An afternoon slot is set aside for first-time selectors with a small stack of records."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-08-22
+
+----
+
+Uuid: b0f1162cd77cb461

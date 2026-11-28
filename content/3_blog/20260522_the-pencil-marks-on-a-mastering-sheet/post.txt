@@ -1,0 +1,17 @@
+Title: The pencil marks on a mastering sheet
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"An engineer explains the small marks that indicate a loud passage, a pause and the end of a side."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: media
+
+----
+
+Date: 2026-05-22
+
+----
+
+Uuid: a6c9a8e0611275e1

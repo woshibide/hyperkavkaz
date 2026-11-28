@@ -1,0 +1,17 @@
+Title: From contact sheet to cover photo
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A designer compares neighboring frames and finds that the blur at the edge gives the sleeve its shape."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: media
+
+----
+
+Date: 2026-10-29
+
+----
+
+Uuid: e8ef981514c4877b

@@ -1,0 +1,9 @@
+Alt: Person sitting in an armchair beside a station wagon.
+
+----
+
+Uuid: vndkfkgaxqsh5byy
+
+----
+
+Template: image

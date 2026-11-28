@@ -1,0 +1,17 @@
+Title: Who drew the catalogue numbers?
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A sheet of hand-lettered numerals gives each spine a slightly different shape."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-07-13
+
+----
+
+Uuid: d5956712de6f7788

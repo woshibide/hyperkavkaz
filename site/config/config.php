@@ -12,6 +12,12 @@ return [
   'hyperkavkaz.preview' => $preview,
   ...($preview ? ['url' => 'https://woshibide.github.io/hyperkavkaz'] : []),
   'debug' => false,
+  'routes' => [
+    [
+      'pattern' => 'press',
+      'action' => fn () => go('contact', 301),
+    ],
+  ],
 
   // (image:) tags get width and height from the file, to prevent layout shift
   'kirbytext' => [

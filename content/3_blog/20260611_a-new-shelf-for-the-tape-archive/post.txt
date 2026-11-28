@@ -1,0 +1,17 @@
+Title: A new shelf for the tape archive
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Session tapes now sit beside their cue sheets so a date on a box can lead back to a take."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-06-11
+
+----
+
+Uuid: 4cc0d97329b47305

@@ -1,0 +1,17 @@
+Title: A photographer remembers soundcheck
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"The contact sheet catches the empty hall, a coil of cable and the moment the first microphone goes live."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: media
+
+----
+
+Date: 2026-07-25
+
+----
+
+Uuid: b96658395cabbdfe

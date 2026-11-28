@@ -1,0 +1,9 @@
+Alt: Black-and-white photo of a person standing beside a car on a road.
+
+----
+
+Uuid: 0614433a40adf441
+
+----
+
+Template: image

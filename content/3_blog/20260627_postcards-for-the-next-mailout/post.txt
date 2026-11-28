@@ -1,0 +1,17 @@
+Title: Postcards for the next mailout
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"The cards carry a small sketch from soundcheck and enough blank space for a note."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-06-27
+
+----
+
+Uuid: d1ee8957c108cfc8

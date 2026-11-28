@@ -7,3 +7,9 @@ fields:
     type: tiptap
     uploads: image
     size: small
+  signupcopy:
+    label: Signup text
+    type: textarea
+    size: small
+    required: true
+    help: Markdown shown before the signup form, including in the footer.

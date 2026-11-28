@@ -1,0 +1,17 @@
+Title: A rehearsal version of Frequencies
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A count-in and a chair scraping the floor set the pace before the first sustained note."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: releases
+
+----
+
+Date: 2026-07-01
+
+----
+
+Uuid: ebe74e148f76faac

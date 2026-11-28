@@ -1,6 +1,5 @@
 title: Artist
 icon: user
-num: zero
 
 columns:
   main:
@@ -9,17 +8,15 @@ columns:
       fields:
         type: fields
         fields:
-          text:
-            label: Biography
-            type: tiptap
-            uploads: image
-            size: large
           links:
-            label: Links
+            label: Artist links
             type: structure
-            help: The artist's own profiles (Bandcamp, Instagram, website), in the order shown here.
+            empty: No artist links yet.
+            help: Add a name and URL for each profile or website. Drag rows to change their order.
             fields:
               label:
+                label: Link name
+                placeholder: Bandcamp
                 type: text
                 required: true
               link:
@@ -32,10 +29,6 @@ columns:
       meta:
         type: fields
         fields:
-          origin:
-            label: Based in
-            type: text
-            help: City or region, shown under the name.
           cover:
             label: Portrait
             type: files

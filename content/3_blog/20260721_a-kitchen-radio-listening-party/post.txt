@@ -1,0 +1,17 @@
+Title: A kitchen radio listening party
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Small radios sit on separate tables, each tuned to the same set at a different volume."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-07-21
+
+----
+
+Uuid: b13c2ac881a139ad

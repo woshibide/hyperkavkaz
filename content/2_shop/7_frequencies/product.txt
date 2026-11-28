@@ -2,7 +2,7 @@ Title: Frequencies
 
 ----
 
-Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Frequencies is test content for the page design. A short description of the record goes here: how it was made, what it sounds like, and what comes in the sleeve."}]}]}
+Text: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse vitae arcu at justo volutpat interdum. Donec euismod, sem quis cursus faucibus, nibh lorem tincidunt nunc, vitae placerat libero justo eu risus.
 
 ----
 
@@ -39,6 +39,10 @@ Link: https://hyperkavkaz.bandcamp.com/album/frequencies
 ----
 
 Artist: - page://yrkad9vvdfnecwzy
+
+----
+
+Isalbum: true
 
 ----
 

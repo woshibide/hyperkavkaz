@@ -1,0 +1,17 @@
+Title: Field recording walk by the station
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A short route follows the platform, the footbridge and the quieter streets beyond the last crossing."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-06-19
+
+----
+
+Uuid: a9e8fe8ac2e931f1

@@ -1,9 +1,0 @@
-Alt: Test portrait of Ashtarak Radio, an abstract gradient.
-
-----
-
-Uuid: jmowt9ug5gkv9pnd
-
-----
-
-Template: image

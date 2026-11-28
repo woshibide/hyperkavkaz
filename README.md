@@ -2,7 +2,6 @@
 
 Kirby 5 site, scaffolded from the official Plainkit.
 Website for the music label HYPERKAVKAZ.
-No design decisions have been made yet.
 
 ## Requirements
 
@@ -22,7 +21,7 @@ Kirby only allows this on localhost.
 
 ## Pages
 
-Home, About, Artists (and one page per artist), Shop (and one page per product), Blog (and one page per post), Press, Privacy policy, and Newsletter.
+Home, About, Artists (and one page per artist), Shop (and one page per product), Blog (and one page per post), Contact, Privacy policy, and Newsletter.
 The site map, code layout and conventions are in `AGENTS.md`; plugins are listed in `PLUGINS.md`.
 
 `kirby/` and `vendor/` are installed by Composer and not tracked.

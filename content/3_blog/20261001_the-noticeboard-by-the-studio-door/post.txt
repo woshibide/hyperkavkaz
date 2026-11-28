@@ -1,0 +1,17 @@
+Title: The noticeboard by the studio door
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Old set lists share the board with bus times and a diagram for wiring the small mixer."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-10-01
+
+----
+
+Uuid: f8a08826ca07b048

@@ -1,9 +1,0 @@
-Alt: Test portrait of Kura Lowlands, an abstract gradient.
-
-----
-
-Uuid: vndkfkgaxqsh5byy
-
-----
-
-Template: image

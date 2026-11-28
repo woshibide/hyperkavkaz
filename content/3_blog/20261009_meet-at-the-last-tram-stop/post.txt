@@ -1,0 +1,17 @@
+Title: Meet at the last tram stop
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A portable listening session follows the short walk from the stop to the rehearsal room."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-10-09
+
+----
+
+Uuid: 49588ed151c65511

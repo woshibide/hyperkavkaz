@@ -1,44 +1,9 @@
 # AGENTS.md
 
 Website for the music label HYPERKAVKAZ.
-The audience is Japanese; the site is written entirely in English.
+The site is written entirely in English.
 Kirby 5 (flat-file CMS, PHP), started from the official Plainkit.
 No build step: plain PHP templates, one CSS file, plain JS modules (Three.js is vendored, see below).
-
-## Status
-
-Design has started, step by step.
-`assets/css/main.css` holds the base reset, the design tokens decided so far, and the shared page frame (header and footer).
-Add colours and layout only once they are decided.
-Pages are designed one at a time and approved by the user before the next one starts.
-
-Decided so far:
-
-- Fonts: self-hosted Pinyon Script for display text through `--font-display` in `main.css`.
-  Running text and UI use the system sans, `--font-text`.
-- Composition: centred. The wordmark, navigation and every footer row sit on the vertical axis of the page.
-- Colours: the `--color-*` custom properties in `main.css` (snow paper, night ink, pomegranate accent for the current page and errors).
-- Header: the wordmark SVG, inlined, then the main navigation in one row (no menu button, also on phones).
-- Page content: a centred column (`.column`, 48rem), headed by a giant page title in the script: `site/snippets/page-head.php`, used by every template unless a page gets a design of its own.
-  The title is one line, exactly as wide as the column, and never taller than half the screen (`assets/js/page-title.js`).
-  A title too long to stay 64px or larger on one line (post titles) wraps at 64px instead.
-- Every section has its own arrangement; do not copy one page's layout to another.
-  Shared parts are components only: `.section-title` (script headings), `.prose` (running text in a 36rem measure, left-aligned), `.facts` (label and value table), `.lead`, `.button`, `.tag`, `.back-link`.
-- Blog: category tabs (`.tabs`), then one row per post: date, category tag, title, and the cover as a 4:3 thumbnail when set.
-- Post: date and category under the title, the cover across the column, the text, then older and newer post cards and "All posts".
-- Artists: an index by first letter (A to Z row, letters without artists dimmed), then the names large in the sans, grouped under script letters, with where each is based and how many releases.
-- Artist: where they are based, a 4:5 portrait, biography, discography (their shop products), their links as pills.
-- Shop: a grid of square covers, three a row (two on phones), artist above title, format, price, and a tag when pre-order or sold out.
-- Product: the artist under the title, the cover, a framed purchase box (price, availability, "Buy" or "Pre-order" with the site it opens), description, details table, numbered tracklist with the total running time.
-- About: a lead statement, the story, an overview table, and the history as a timeline.
-- Press: introduction, a framed press contact, coverage as a dated table (stacked on phones), the press kit as download cards.
-- Links: one large pill button per link, with the site it opens under the name.
-- Privacy (legal template): effective and revision dates under the title, a framed contents list, articles numbered from the text's level 2 headings.
-- Newsletter page: the form in a framed panel, under the page's own introduction.
-- Not found: a short explanation, then every section as a tile.
-- Dates: `2026.10.23` (year first, the order Japanese readers expect), everywhere through `site/snippets/date.php`.
-- Pagination: previous, up to 5 page numbers, next (`site/snippets/pagination.php`).
-- Footer: newsletter sign-up, socials (Bandcamp, Instagram, YouTube), then Links, Privacy policy and "Hyperkavkaz" in the script.
 
 ## Commands
 
@@ -60,26 +25,27 @@ That is acceptable locally only; on Apache, `.htaccess` blocks those paths.
 | URL | Template | Blueprint | Notes |
 | --- | --- | --- | --- |
 | `/` | `home` | `home` | Home. Three.js shield emblem with a reference image fallback. No editable fields. |
-| `/artists` | `artists` | `artists` | Listed artists, sorted by title. |
-| `/artists/{slug}` | `artist` | `artist` | Based in, portrait (cover), biography, links. Discography comes from shop products that name the artist. |
+| `/artists` | `artists` | `artists` | Listed artists, in Panel order. |
+| `/artists/{slug}` | `artist` | `artist` | Name, portrait, discography with tracklists from linked shop products, artist links and a return to the directory. |
 | `/shop` | `shop` | `shop` | Listed products, in Panel order. |
 | `/shop/{slug}` | `product` | `product` | Price, availability, shop link, artist, format, catalogue number, release date, cover, description, tracklist. No cart or checkout: "Buy" opens the shop link (Bandcamp). |
-| `/blog` | `blog` | `blog` | Listed posts, newest first, 10 per page (`/blog/page:2`). Filter by category with `/blog/category:events`; an unknown category is a 404. |
+| `/blog` | `blog` | `blog` | All listed posts, newest first, with date, title and category. Filter with `/blog?category=events`. |
 | `/blog/{slug}` | `post` | `post` | Category, date, cover, text. Folder number is the date (`num: date`). |
-| `/about` | `about` | `about` | Lead, text, overview table, history. |
-| `/press` | `press` | `press` | Media and PR: intro, press contact, coverage list, press kit downloads (the page's files). |
+| `/about` | `about` | `about` | Markdown text followed by the contact email. |
+| `/contact` | `press` | `press` | Contact email, Markdown introduction, listed Media posts and press kit downloads. The former `/press` URL redirects here. |
 | `/links` | `links` | `links` | Unlisted, linked from the footer. Socials and other project links, in Panel order. |
 | `/privacy` | `legal` | `legal` | Unlisted, linked from the footer. In effect since, last revised, articles from level 2 headings. |
 | `/newsletter` | `newsletter` | `newsletter` | Unlisted. Handles the sign-up form posted from every page footer. |
 | error | `error` | `default` | Kirby's 404 page, titled "Page not found". |
 
-Main navigation is the listed top-level pages, in folder order: Artists, Shop, Blog, About, Press.
+Main navigation is the listed top-level pages, in folder order: Artists, Shop, Blog, About, Contact.
 
 ## Code layout
 
 - `site/snippets/layout.php`: the HTML document, header navigation and footer. Templates fill it with `snippet('layout', slots: true)`.
   The `<head>` is built with the `htmlhead()` helper (HTML Head plugin); the Matomo snippet sits before `</body>`.
-- `site/blueprints/site.yml`: Panel dashboard, with a Settings tab: the footer's social URLs (Bandcamp, Instagram, YouTube; empty ones are left out) and Loop on/off.
+- `site/blueprints/site.yml`: Panel dashboard, with a Settings tab: the footer's social URLs (Bandcamp, Instagram, YouTube, SoundCloud, Telegram; empty ones are left out) and Loop on/off.
+  The footer's listening links are an ordered structure in the same tab.
 - `site/controllers/`: collection logic (filter, sort, paginate). Templates stay thin.
 - `site/models/product.php`: `ProductPage::formattedPrice()`, using `NumberFormatter`.
 - `site/models/product.php` also has `ProductPage::AVAILABILITY`, `availabilityLabel()`, `runningTime()` (tracklist total) and `linkHost()`.
@@ -89,15 +55,13 @@ Main navigation is the listed top-level pages, in folder order: Artists, Shop, B
 - `site/snippets/tiptap/heading.php`: overrides the Tiptap plugin's heading so level 2 headings get an id (slug of their text), matching `LegalPage::articles()`.
 - `site/snippets/cover.php`: the page's `cover` image, resized to at most 1600px, with `width`, `height` and `alt`.
 - `site/snippets/newsletter.php`: the sign-up form.
-- `site/snippets/page-head.php`: the page's `<h1>`, giant and in the script; extra content (like the blog's tabs) goes in its default slot.
+- `site/snippets/page-head.php`: the page's `<h1>`; extra content (like the blog's tabs) goes in its default slot.
 - `site/snippets/date.php`: a `<time>` element for any date field, `snippet('date', ['date' => $page->date()])`; add `'month' => true` for 2026.10.
 - `site/snippets/pagination.php`: numbered pagination for any paginated collection.
 - `site/blueprints/files/image.yml`: all uploaded images use this; it adds the `alt` field.
 - `assets/svg/hyperkavkaz.svg`: the wordmark as outlined paths (exported from Illustrator, so no font file is shipped).
-  The header inlines it with `svg()` and colours it with `currentColor`, so keep the file clean after a re-export: no XML declaration, no `id` or `data-name` attributes, no fills, and `aria-hidden="true" focusable="false"` on the root.
-- `assets/js/main.js`: loaded on every page; imports `page-title.js`.
-- `assets/js/page-title.js`: fits each `.page-title` to its column by the ink of the glyphs (measured on a canvas, because script swashes overflow the text box), capped at half the viewport height, refitted on resize.
-  Without JavaScript the CSS fallback size applies.
+  Keep the file clean after a re-export: no XML declaration, no `id` or `data-name` attributes, no fills, and `aria-hidden="true" focusable="false"` on the root.
+- JavaScript is loaded by the pages that need it; the shared frame and titles use HTML and CSS.
 - `assets/js/emblem.js`: loads the home shield with named panel hit targets and honours reduced motion.
   Rebuild the model and enamel bump map with `scripts/export-emblem.py`, using the supplied Blender scene, JPEG emblem and September lighting reference.
   The GLB embeds the leather albedo, normal and packed ORM textures, plus albedo and ORM for the red enamel.
@@ -114,8 +78,7 @@ Add any further addon at the same path it has under `examples/jsm/`.
 ## Conventions
 
 - Language: all site text is English, `lang="en"`.
-  Never use Japanese words or characters anywhere: content, templates, Panel labels, code, comments, alt text, or file names.
-  Design guidance aimed at Japanese audiences (such as the `japanese-webdesign` skill) applies to layout, density and trust, never to wording; replace its Japanese labels with English ones.
+  Use English for content, templates, Panel labels, code, comments, alt text and file names.
 - Escape all output: `->esc()` on fields, `esc()` on strings.
 - Rich text fields use the Tiptap editor (`type: tiptap`, `uploads: image`) and render with `->tiptapText()`, never `->kirbytext()`.
 - Every listing renders an empty state.
@@ -124,16 +87,17 @@ Add any further addon at the same path it has under `examples/jsm/`.
 - Indentation is 2 spaces (`.editorconfig`).
 - Prices are in EUR.
   The currency is set in two places that must match: `ProductPage::CURRENCY` and the `after` label of the price field in `blueprints/pages/product.yml`.
-- Blog categories are `media` (interviews, features) and `events`.
+- Blog categories are `media` (interviews, features), `events`, `releases` and `news`.
   They are set in two places that must match: `PostPage::CATEGORIES` and the options of the category field in `blueprints/pages/post.yml`.
 - Product availability is `available`, `preorder` or `soldout`, set in two places that must match: `ProductPage::AVAILABILITY` and the options of the availability field in `blueprints/pages/product.yml`.
 - Never name a field after a `Page` method such as `status`, `url`, `parent`, `files` or `num` (`title` is the built-in exception): `$page->status()` returns the page status, not the field.
 
 ## Newsletter
 
-The form validates the address and shows a confirmation, but it is not connected to a provider.
-Valid addresses are discarded.
-Connect the provider at the `TODO` in `site/controllers/newsletter.php`.
+The form validates the address and requires explicit newsletter consent in both HTML and the controller.
+It is not connected to a provider, so valid submissions show an unavailable message instead of claiming a subscription was created.
+The unchecked consent box explains the newsletter's purpose; withdrawal information and the Privacy policy link sit inside the signup section.
+Connect the provider at the `TODO` in `site/controllers/newsletter.php`, with double opt-in, consent wording/version and timestamp records, and unsubscribe support.
 Spam protection is a honeypot field (`website`).
 The form has no CSRF token, on purpose: a token would start a session on every page and stop Staticache from caching any page.
 For the same reason it does not use Uniform (see `PLUGINS.md`).
@@ -177,7 +141,9 @@ Prefer MCP tools for project facts: `kirby_init` first, then `kirby_blueprints_i
 
 - Check UI code against the Vercel Web Interface Guidelines:
   https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md
-- When the design phase starts, use the `frontend-design` skill.
+- Use the `frontend-design` skill for design work.
+- Review one page at a time and get approval before starting the next.
+- Preserve existing content, routes and functionality.
 - The quality floor applies from day one: keyboard focus visible, `prefers-reduced-motion` respected, layouts work at phone width.
 
 ## Verify a change

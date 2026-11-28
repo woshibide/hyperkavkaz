@@ -22,7 +22,7 @@ ORIGIN = f"https://{HOST}"
 ASSET_ROOTS = ("assets/", "media/pages/", "media/site/")
 ASSET_TYPES = {
     ".css", ".js", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".avif", ".gif",
-    ".ico", ".pdf", ".zip", ".woff", ".woff2", ".mp3", ".mp4", ".webm", ".glb",
+    ".ico", ".pdf", ".zip", ".woff", ".woff2", ".ttf", ".mp3", ".mp4", ".webm", ".glb",
 }
 MODULE_IMPORT = re.compile(
     r"""^\s*(?:import\s+(?:[^;'"]*?\s+from\s+)?|export\s+[^;'"]*?\s+from\s+)['"]([^'"]+)['"]""",

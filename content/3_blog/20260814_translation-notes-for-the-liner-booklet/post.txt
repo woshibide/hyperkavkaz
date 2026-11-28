@@ -1,0 +1,17 @@
+Title: Translation notes for the liner booklet
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"The booklet team compares three spellings of a place name and leaves a pronunciation note in the margin."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-08-14
+
+----
+
+Uuid: ef3914c6d2b531e7

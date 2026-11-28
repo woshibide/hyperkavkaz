@@ -1,0 +1,17 @@
+Title: Delta Signals in headphones
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"The digital edition pairs a close mix with a wider one that leaves the room microphones open."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: releases
+
+----
+
+Date: 2026-06-15
+
+----
+
+Uuid: ba2e40b64c2194c9

@@ -2,57 +2,15 @@ Title: About
 
 ----
 
-Lead: HYPERKAVKAZ is an independent record label for music from the Caucasus, released on vinyl, cassette and digital, and played in Japan.
+Text:
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer ac nisl vel lectus fermentum posuere. Mauris in sem vitae est suscipit ullamcorper. Donec quis mi sed erat tincidunt feugiat. Sed faucibus, augue eu finibus blandit, neque erat cursus justo, ut tincidunt neque tellus vel arcu. Aliquam erat volutpat. Praesent non tortor a quam placerat porttitor. Quisque eget magna vel lorem pretium laoreet, vitae feugiat metus tincidunt.
+
+Curabitur euismod lorem at libero malesuada, sit amet sollicitudin mauris tristique. Aliquam faucibus ligula vitae risus posuere, in luctus est viverra. Cras dignissim neque ut ligula tempor, sed pharetra turpis eleifend. Nulla facilisi. Suspendisse potenti. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. Etiam euismod, est ac dignissim finibus, sem mauris posuere nulla, ac vehicula ante tortor et leo.
 
 ----
 
-Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"We started the label in 2026 to give artists from Georgia, Armenia, Azerbaijan and the North Caucasus a home far from home. Every release is mastered, pressed and shipped with care, and every artist keeps the rights to their music."}]},{"type":"paragraph","content":[{"type":"text","text":"We put on listening sessions and club nights in Tokyo, Osaka and Kyoto, and bring artists on tour. This text is test content."}]}]}
-
-----
-
-Facts:
-
-- 
-  label: Name
-  value: HYPERKAVKAZ
-- 
-  label: Founded
-  value: April 2026
-- 
-  label: Based in
-  value: Tokyo and Tbilisi
-- 
-  label: Releases
-  value: Vinyl, cassette, CD and digital
-- 
-  label: Sold through
-  value: Bandcamp
-- 
-  label: Contact
-  value: hello@example.com
-
-----
-
-History:
-
-- 
-  date: 2026-04-01
-  event: The label is founded in Tokyo.
-- 
-  date: 2026-04-28
-  event: Launch party in Shibuya.
-- 
-  date: 2026-05-15
-  event: 'First release: Aragvi Drift, Riverbed Hours (HK-001).'
-- 
-  date: 2026-06-03
-  event: Pop-up shop in Kyoto.
-- 
-  date: 2026-09-30
-  event: First tour, five cities in Japan.
-- 
-  date: 2026-10-18
-  event: Release night in Tokyo.
+Email: hello@example.com
 
 ----
 

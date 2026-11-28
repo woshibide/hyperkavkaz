@@ -1,0 +1,17 @@
+Title: Sunday afternoon speaker test
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Listeners bring one familiar record and try the same passage from three seats in the room."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-05-18
+
+----
+
+Uuid: 4e86d8a4099cf952

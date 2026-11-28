@@ -1,0 +1,17 @@
+Title: Inside the first mailbag
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"The first stack of envelopes includes a drawing, a track request and a map to a record shop."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-05-10
+
+----
+
+Uuid: 154de2faf02f9f63

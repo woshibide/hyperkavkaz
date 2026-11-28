@@ -6,22 +6,19 @@ Links:
 
 - 
   label: Bandcamp
-  link: https://hyperkavkaz.bandcamp.com
+  link: https://hyperkavkaz.bandcamp.com/
 - 
   label: Instagram
   link: https://www.instagram.com/hyperkavkaz
 - 
   label: YouTube
-  link: https://www.youtube.com/@hyperkavkaz
+  link: https://www.youtube.com/@HyperKavkaz
 - 
   label: SoundCloud
   link: https://soundcloud.com/hyperkavkaz
 - 
-  label: Mixcloud
-  link: https://www.mixcloud.com/hyperkavkaz
-- 
-  label: Resident Advisor
-  link: https://ra.co/labels/hyperkavkaz
+  label: Telegram
+  link: https://t.me/hyperKABKA3
 
 ----
 

@@ -1,0 +1,17 @@
+Title: A conversation about silence between tracks
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Two musicians listen to different gaps between the same songs and explain which pause feels right."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: media
+
+----
+
+Date: 2026-08-26
+
+----
+
+Uuid: d28b0baacc7c38ba

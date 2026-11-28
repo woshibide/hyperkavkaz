@@ -1,0 +1,17 @@
+Title: The label bag goes missing at rehearsal
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A tracing of the patches on a canvas bag turns into a small illustrated lost-and-found notice."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-08-30
+
+----
+
+Uuid: 09328b9b44a0461a

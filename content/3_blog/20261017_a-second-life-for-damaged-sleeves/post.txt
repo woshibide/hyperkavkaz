@@ -1,0 +1,17 @@
+Title: A second life for damaged sleeves
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Creased outer jackets become dividers for the shop crates, with catalogue numbers written across the tabs."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-10-17
+
+----
+
+Uuid: 87c474331b3a0ad9

@@ -1,0 +1,17 @@
+Title: What the room microphones heard
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"An engineer solos the distant pair to reveal footsteps and reflections hidden under the close recording."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: media
+
+----
+
+Date: 2026-08-10
+
+----
+
+Uuid: 75c5d2cd67d4af91

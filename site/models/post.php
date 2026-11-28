@@ -8,6 +8,8 @@ class PostPage extends Page
   public const CATEGORIES = [
     'media'  => 'Media',
     'events' => 'Events',
+    'releases' => 'Releases',
+    'news' => 'News',
   ];
 
   public function categoryLabel(): ?string

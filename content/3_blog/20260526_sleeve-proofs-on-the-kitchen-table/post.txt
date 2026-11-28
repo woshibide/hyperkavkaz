@@ -1,0 +1,17 @@
+Title: Sleeve proofs on the kitchen table
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"Three shades of red look almost identical under a lamp. Daylight settles the choice."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: news
+
+----
+
+Date: 2026-05-26
+
+----
+
+Uuid: de25e7f8a85bf1e6

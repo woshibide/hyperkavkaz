@@ -1,63 +1,52 @@
 <?php snippet('layout', slots: true) ?>
-  <div class="column">
+  <div class="column contact-page">
     <?php snippet('page-head') ?>
 
+    <?php if (V::email($page->email()->value())): ?>
+      <p class="contact-email"><?= Html::email($page->email()->value()) ?></p>
+    <?php endif ?>
+
     <?php if ($page->text()->isNotEmpty()): ?>
-      <div class="lead-text"><?= $page->text()->tiptapText() ?></div>
+      <div class="prose markdown-copy"><?= $page->text()->markdown(['safe' => true, 'breaks' => false]) ?></div>
     <?php endif ?>
 
-    <?php if ($page->email()->isNotEmpty()): ?>
-      <section class="contact-card" aria-labelledby="press-contact">
-        <h2 id="press-contact">Press contact</h2>
-        <p class="contact-card-email"><?= Html::email($page->email()->value()) ?></p>
-      </section>
-    <?php endif ?>
-
-    <?php if (($coverage = $page->coverage()->toStructure()->sortBy('date', 'desc'))->isNotEmpty()): ?>
-      <section class="section" aria-labelledby="press-coverage">
-        <h2 class="section-title" id="press-coverage">Coverage</h2>
-        <table class="coverage">
+    <section class="section" aria-labelledby="press-coverage">
+      <h2 class="section-title" id="press-coverage">Coverage</h2>
+      <?php if ($coverage->isEmpty()): ?>
+        <p>No coverage yet.</p>
+      <?php else: ?>
+        <table aria-labelledby="press-coverage">
           <thead>
-            <tr>
-              <th scope="col">Date</th>
-              <th scope="col">Outlet</th>
-              <th scope="col">Article</th>
-            </tr>
+            <tr><th scope="col">Date</th><th scope="col">Article</th></tr>
           </thead>
           <tbody>
-            <?php foreach ($coverage as $item): ?>
+            <?php foreach ($coverage as $post): ?>
               <tr>
-                <td class="coverage-date"><?php snippet('date', ['date' => $item->date()]) ?></td>
-                <td class="coverage-outlet"><?= $item->outlet()->esc() ?></td>
-                <td class="coverage-headline">
-                  <?php if ($item->link()->isNotEmpty()): ?>
-                    <a href="<?= $item->link()->esc('attr') ?>"><?= $item->headline()->esc() ?></a>
-                  <?php else: ?>
-                    <?= $item->headline()->esc() ?>
-                  <?php endif ?>
-                </td>
+                <td><?php snippet('date', ['date' => $post->date()]) ?></td>
+                <td><a href="<?= esc($post->url(), 'attr') ?>"><?php snippet('title-text', ['item' => $post]) ?></a></td>
               </tr>
             <?php endforeach ?>
           </tbody>
         </table>
-      </section>
-    <?php endif ?>
+      <?php endif ?>
+    </section>
 
-    <?php if (($downloads = $page->files()->sortBy('sort', 'filename'))->isNotEmpty()): ?>
-      <section class="section" aria-labelledby="press-kit">
-        <h2 class="section-title" id="press-kit">Press kit</h2>
-        <ul class="downloads">
+    <section class="section" aria-labelledby="press-kit">
+      <h2 class="section-title" id="press-kit">Press kit</h2>
+      <?php if (($downloads = $page->files()->sortBy('sort', 'asc', 'filename', 'asc'))->isEmpty()): ?>
+        <p>No downloads yet.</p>
+      <?php else: ?>
+        <ul class="detail-list">
           <?php foreach ($downloads as $file): ?>
             <li>
-              <a href="<?= $file->url() ?>" download>
-                <span class="downloads-type" aria-hidden="true"><?= Str::upper($file->extension()) ?></span>
-                <span class="downloads-name"><?= esc($file->filename()) ?></span>
-                <span class="downloads-size"><?= Str::upper($file->extension()) ?>, <?= $file->niceSize() ?></span>
+              <a href="<?= esc($file->url(), 'attr') ?>" download>
+                <span><?= esc($file->filename()) ?></span>
+                <span class="detail-list-meta"><?= Str::upper($file->extension()) ?>, <?= $file->niceSize() ?></span>
               </a>
             </li>
           <?php endforeach ?>
         </ul>
-      </section>
-    <?php endif ?>
+      <?php endif ?>
+    </section>
   </div>
 <?php endsnippet() ?>

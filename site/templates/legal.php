@@ -15,7 +15,7 @@
     <?php endsnippet() ?>
 
     <?php if (count($articles) > 1): ?>
-      <nav class="contents" aria-labelledby="contents-title">
+      <nav aria-labelledby="contents-title">
         <h2 id="contents-title">Contents</h2>
         <ol>
           <?php foreach ($articles as $id => $title): ?>

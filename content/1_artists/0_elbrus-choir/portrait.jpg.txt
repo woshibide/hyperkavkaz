@@ -1,9 +1,0 @@
-Alt: Test portrait of Elbrus Choir, an abstract gradient.
-
-----
-
-Uuid: nsnb6jatc0xlrt7c
-
-----
-
-Template: image

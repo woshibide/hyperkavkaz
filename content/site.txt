@@ -2,7 +2,7 @@ Title: HYPERKAVKAZ
 
 ----
 
-Bandcamp: https://hyperkavkaz.bandcamp.com
+Bandcamp: https://hyperkavkaz.bandcamp.com/
 
 ----
 
@@ -10,7 +10,44 @@ Instagram: https://www.instagram.com/hyperkavkaz
 
 ----
 
-Youtube: https://www.youtube.com/@hyperkavkaz
+Youtube: https://www.youtube.com/@HyperKavkaz
+
+----
+
+Soundcloud: https://soundcloud.com/hyperkavkaz
+
+----
+
+Telegram: https://t.me/hyperKABKA3
+
+----
+
+Listeninglinks:
+
+-
+  label: Apple Music
+  link: https://geo.music.apple.com/gb/album/_/1744304009?mt=1&app=music&ls=1
+-
+  label: Spotify
+  link: https://open.spotify.com/album/0XfLM2j8WHJ7BEByW3ATpi
+-
+  label: YouTube Music
+  link: https://music.youtube.com/playlist?list=OLAK5uy_kGEwOjq-Hhh4WprRpl0PBFCi6CSR3OWfE
+-
+  label: SoundCloud
+  link: https://soundcloud.com/hyperkavkaz/sets/hyperkavkaz-volume-one?utm_medium=api&utm_campaign=social_sharing&utm_source=id_314547
+-
+  label: TIDAL
+  link: https://listen.tidal.com/album/361555157
+-
+  label: Amazon Music
+  link: https://music.amazon.com/albums/B0D3581JBR
+-
+  label: Pandora
+  link: https://www.pandora.com/AL:34319125
+-
+  label: Deezer
+  link: https://www.deezer.com/album/580967431
 
 ----
 

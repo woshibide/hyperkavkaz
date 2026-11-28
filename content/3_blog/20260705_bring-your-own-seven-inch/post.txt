@@ -1,0 +1,17 @@
+Title: Bring your own seven-inch
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"A single turntable and two-minute changeovers keep the listening order in the hands of the room."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-07-05
+
+----
+
+Uuid: 3848cb0886a842a5

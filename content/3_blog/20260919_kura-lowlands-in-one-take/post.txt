@@ -1,0 +1,17 @@
+Title: Kura Lowlands in one take
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"The edit preserves an entire rehearsal pass, including the pause before the drummer finds the pulse."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: releases
+
+----
+
+Date: 2026-09-19
+
+----
+
+Uuid: 8bc2dc99b0f126bf

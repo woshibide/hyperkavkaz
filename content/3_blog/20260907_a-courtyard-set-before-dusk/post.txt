@@ -1,0 +1,17 @@
+Title: A courtyard set before dusk
+
+----
+
+Text: {"type":"doc","content":[{"type":"paragraph","content":[{"type":"text","text":"The musicians begin without amplification and bring up a single speaker as the light fades."}]},{"type":"paragraph","content":[{"type":"text","text":"Placeholder post for the HYPERKAVKAZ blog."}]}]}
+
+----
+
+Category: events
+
+----
+
+Date: 2026-09-07
+
+----
+
+Uuid: 6fc6770144094228

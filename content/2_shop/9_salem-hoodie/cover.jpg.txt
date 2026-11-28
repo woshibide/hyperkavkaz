@@ -1,0 +1,9 @@
+Alt: Black hoodie with multicolored SALEM lettering across the chest.
+
+----
+
+Uuid: 2df90ab139df397c
+
+----
+
+Template: image
